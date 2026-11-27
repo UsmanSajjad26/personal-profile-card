@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f1f5f9;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    transition: background 0.3s ease;
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    color: #0f172a;
+    text-align: center;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+body.dark {
+    background: #0f172a;
+}
+
+body.dark .card {
+    background: #1e293b;
+    color: white;
+}
+
+body.dark .name h1 {
+    color: white;
+}
+
+body.dark .description p,
+body.dark .additional-info p {
+    color: #cbd5e1;
+}
+
+.theme-btn {
+    display: block;
+    margin: 0 0 20px auto;
+    padding: 9px 13px;
+    background: #e2e8f0;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+body.dark .theme-btn {
+    background: #334155;
+    color: white;
+}
+
+.image {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #2563eb;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.name h1 {
+    font-size: 25px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.role h2 {
+    font-size: 17px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.description p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.additional-info {
+    display: none;
+    text-align: left;
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.additional-info.show {
+    display: block;
+}
+
+.additional-info p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+body.dark .additional-info {
+    background: #334155;
+}
+
+.info-btn {
+    background: #64748b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background 0.3s ease;
+}
+
+.info-btn:hover {
+    background: #475569;
+}
+
+.btn button {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn button:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+    .card {
+        max-width: 350px;
+        padding: 25px 20px;
+    }
+
+    .name h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .card {
+        max-width: 100%;
+        padding: 22px 18px;
+    }
+
+    .image {
+        width: 110px;
+        height: 110px;
+    }
+
+    .name h1 {
+        font-size: 21px;
+    }
+
+    .role h2 {
+        font-size: 16px;
+    }
+
+    .description p {
+        font-size: 13px;
+    }
+}
